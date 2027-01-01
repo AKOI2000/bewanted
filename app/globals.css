@@ -1,34 +1,17 @@
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-html {
-  height: 100%;
-}
-
-html,
-body {
-  max-width: 100vw;
-  overflow-x: hidden;
-}
-
-body {
-  min-height: 100%;
-  display: flex;
-  flex-direction: column;
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  --manga-paper: #f6f4ee;
+  --manga-white: #ffffff;
+  --manga-tone: #ebebeb;
+  --manga-tone-dark: #dcdcdc;
+  --ink: #0b0b0b;
+  --ink-soft: #2e2e2e;
+  --ink-muted: #525252;
+  --parchment: #e7d7bc;
+  --crimson: #c81d25;
+  --crimson-dark: #941118;
+  --shadow-ink: 6px 6px 0px #0b0b0b;
+  --shadow-ink-sm: 4px 4px 0px #0b0b0b;
+  --shadow-ink-lg: 9px 9px 0px #0b0b0b;
 }
 
 * {
@@ -37,13 +20,56 @@ body {
   margin: 0;
 }
 
-a {
-  color: inherit;
-  text-decoration: none;
+html,
+body {
+  min-height: 100%;
+  max-width: 100vw;
+  overflow-x: hidden;
+  background-color: var(--manga-paper);
+  /* Classic manga newsprint halftone dot background */
+  background-image:
+    radial-gradient(rgba(11, 11, 11, 0.11) 1.15px, transparent 1.15px),
+    linear-gradient(180deg, #faf8f3 0%, #f1eee6 100%);
+  background-size: 14px 14px, 100% 100%;
+  color: var(--ink);
+  font-family: var(--font-space-grotesk), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
 }
 
-@media (prefers-color-scheme: dark) {
-  html {
-    color-scheme: dark;
-  }
+button,
+input,
+select {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.halftone-overlay {
+  background-image: radial-gradient(rgba(11, 11, 11, 0.16) 1.25px, transparent 1.25px);
+  background-size: 7px 7px;
+}
+
+.halftone-dense {
+  background-image: radial-gradient(rgba(11, 11, 11, 0.24) 1.3px, transparent 1.3px);
+  background-size: 5px 5px;
+}
+
+.speed-lines {
+  background-image: repeating-conic-gradient(
+    from 0deg at 50% 50%,
+    rgba(11, 11, 11, 0.06) 0deg 1.8deg,
+    transparent 1.8deg 8.5deg
+  );
+}
+
+.manga-stripe-bg {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(11, 11, 11, 0.05) 0px,
+    rgba(11, 11, 11, 0.05) 3px,
+    transparent 3px,
+    transparent 11px
+  );
 }

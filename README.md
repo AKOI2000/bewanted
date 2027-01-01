@@ -1,36 +1,72 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# BeWanted — Interactive One Piece–Inspired Manga & Wanted Poster Maker
+
+**BeWanted** is a 100% client-side **One Piece** fan project where you enter your pirate name and portrait, play through a 4-chapter black-and-white Shonen manga adventure with voice narration, and earn a custom high-resolution Marine Wanted Poster shaped by your choices.
+
+> **Privacy First — Nothing Is Saved:** There is no backend, database, or cloud storage. Your name and photo stay strictly in browser memory for your current session and disappear as soon as you refresh or close the tab.
+
+## Features
+
+- **Pirate Identity & Framing (iPhone HEIC Supported):** Upload JPG, PNG, WebP, or iPhone `.heic` / `.heif` photos (converted client-side via `heic2any`), then zoom and pan to frame your portrait in a live 4:3 poster preview.
+- **4 Playable Grand Line Volumes:**
+  1. *The Dawn Port Raid* (East Blue — Classic Swashbuckler)
+  2. *Vault of the Golden Bell* (Sky Island — Treasure Hunt)
+  3. *Breakout from Iron Reef* (Grand Line — Prison Break & Chaos)
+  4. *The Forbidden Fruit Auction* (New World — High-Stakes Heist)
+- **Black-and-White Shonen Manga Reader:** Multi-panel manga spreads with custom B&W illustrations, halftone screentones, speedlines, English + Japanese katakana SFX, witness reaction panels, and split hero speech bubbles featuring your name and manga-inked portrait.
+- **Voice Narration:** Built-in browser speech narration (`window.speechSynthesis`) with Narrate / Stop and Mute controls.
+- **Choice-Driven Marine Bounty System:** Every decision updates your live Berry (`฿`) bounty and tracks traits (`Chaos`, `Cunning`, `Honor`, `Infamy`) to calculate your final bounty, pirate epithet, threat rank, and status.
+- **Realistic Wanted Poster Studio & PNG Export:** High-resolution (`900 × 1320`) HTML5 Canvas poster renderer featuring an aged antique parchment texture, `multiply` ink blending, custom vector Berry symbol, ornate side scroll flourishes, **Aged Parchment / Clean Print** paper styles, **DEAD OR ALIVE / ONLY ALIVE** mentions, portrait filters (**Full Color**, **Classic Sepia**, **Manga Ink**), optional **`???`** hidden bounty, and one-click PNG download.
+
+## Tech Stack
+
+- **Framework:** Next.js 16 (App Router + Turbopack) & React 19
+- **Poster Rendering:** HTML5 Canvas API + Google Fonts (`Playfair Display`, `Scheherazade New`, `Oswald`, `Bangers`, `Space Grotesk`, `JetBrains Mono`)
+- **Voice Narration:** Web Speech API (`speechSynthesis`)
+- **HEIC Conversion:** `heic2any` (dynamically imported client-side on demand)
 
 ## Getting Started
 
-First, run the development server:
+Install dependencies and start the development server:
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+### Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `npm run dev` — Start local development server
+- `npm run lint` — Run ESLint
+- `npm run build` — Create production build
+- `npm run start` — Start production server
 
-## Learn More
+## Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+```text
+app/
+├── components/
+│   ├── BeWantedApp.jsx          # Main 4-step client flow & manga magazine shell
+│   ├── IdentityStep.jsx         # Name input, HEIC/image upload & framing crop
+│   ├── StorySelectStep.jsx      # 4 Manga Volume cover cards
+│   ├── MangaStoryStep.jsx       # Pure B&W manga reader, choices & voice controls
+│   ├── PosterStep.jsx           # Wanted Poster studio & PNG download
+│   └── BeWantedApp.module.css   # Full Shonen manga UI styles
+├── data/
+│   └── stories.js               # 4 interactive stories & bounty scoring engine
+├── hooks/
+│   └── useNarrator.js           # Client-side Web Speech API narration hook
+├── lib/
+│   └── posterCanvas.js          # 900x1320 HTML5 Canvas Wanted Poster renderer
+├── globals.css
+├── layout.js
+└── page.js
+public/
+├── manga/                       # B&W Shonen manga volume illustrations
+└── poster/                      # Antique aged parchment texture
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Disclaimer
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+I am just a fan of **One Piece** who built this for fun! **BeWanted** is an independent, non-commercial fan project inspired by Eiichiro Oda's *One Piece* and is not affiliated with, sponsored by, or endorsed by Eiichiro Oda, Shueisha, or Toei Animation. All rights to *One Piece* belong to their respective owners.

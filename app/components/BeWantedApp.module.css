@@ -1,0 +1,1384 @@
+.appShell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Manga Magazine Top Bar */
+.topBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 24px;
+  background: var(--manga-white);
+  border-bottom: 4px solid var(--ink);
+  position: sticky;
+  top: 0;
+  z-index: 30;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.brandMark {
+  font-family: var(--font-bangers), cursive;
+  font-size: 1.95rem;
+  letter-spacing: 0.08em;
+  color: var(--manga-white);
+  background: var(--ink);
+  padding: 2px 12px;
+  transform: skewX(-6deg);
+  box-shadow: 3px 3px 0 var(--crimson);
+  line-height: 1.1;
+}
+
+.brandJp {
+  font-weight: 900;
+  font-size: 0.86rem;
+  letter-spacing: 0.08em;
+  color: var(--ink);
+}
+
+.brandTag {
+  font-family: var(--font-jetbrains-mono), monospace;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  padding: 2px 8px;
+  background: var(--manga-paper);
+}
+
+.stepper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.stepPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-jetbrains-mono), monospace;
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 5px 10px;
+  border: 2px solid var(--ink);
+  background: var(--manga-white);
+  color: var(--ink-muted);
+}
+
+.stepNum {
+  font-family: var(--font-bangers), cursive;
+  font-size: 0.95rem;
+  letter-spacing: 0.06em;
+}
+
+.stepPillActive {
+  background: var(--ink);
+  color: var(--manga-white);
+  box-shadow: 3px 3px 0 var(--crimson);
+}
+
+.stepPillDone {
+  background: var(--manga-tone);
+  color: var(--ink);
+  text-decoration: line-through;
+}
+
+.mainContent {
+  flex: 1;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 26px 18px 52px;
+}
+
+.mangaFooter {
+  border-top: 4px solid var(--ink);
+  background: var(--manga-white);
+  padding: 12px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-family: var(--font-jetbrains-mono), monospace;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+/* Shared Manga Page Spread Container */
+.mangaSpread {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.inkTag {
+  display: inline-block;
+  font-family: var(--font-jetbrains-mono), monospace;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  background: var(--ink);
+  color: var(--manga-white);
+  padding: 4px 10px;
+  text-transform: uppercase;
+}
+
+.katakanaBadge {
+  font-weight: 900;
+  font-size: 1.7rem;
+  letter-spacing: 0.06em;
+  color: var(--ink);
+  transform: rotate(-6deg);
+  text-shadow:
+    2px 2px 0 #fff,
+    -2px -2px 0 #fff,
+    2px -2px 0 #fff,
+    -2px 2px 0 #fff;
+}
+
+/* Hero / Extra Splash Panel */
+.heroBannerPanel {
+  background-color: var(--manga-white);
+  border: 4px solid var(--ink);
+  box-shadow: var(--shadow-ink);
+  padding: 18px 22px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  position: relative;
+  overflow: hidden;
+}
+
+.heroBannerTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.heroBannerBody {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.heroTitle {
+  font-family: var(--font-bangers), cursive;
+  font-size: clamp(2.6rem, 5.5vw, 4.1rem);
+  letter-spacing: 0.05em;
+  color: var(--ink);
+  line-height: 0.96;
+  text-shadow: 3px 3px 0 rgba(11, 11, 11, 0.14);
+}
+
+.sectionTitle {
+  font-family: var(--font-bangers), cursive;
+  font-size: clamp(2.1rem, 4.2vw, 3.2rem);
+  letter-spacing: 0.05em;
+  color: var(--ink);
+  line-height: 1;
+}
+
+.heroBubble {
+  max-width: 460px;
+  background: var(--manga-white);
+  border: 3px solid var(--ink);
+  border-radius: 36% / 48%;
+  padding: 14px 24px;
+  text-align: center;
+  font-size: 0.84rem;
+  font-weight: 800;
+  line-height: 1.38;
+  letter-spacing: 0.02em;
+  box-shadow: var(--shadow-ink-sm);
+}
+
+/* Manga Panel Box */
+.mangaPanelBox,
+.previewPanelBox,
+.posterStagePanel {
+  background: var(--manga-white);
+  border: 4px solid var(--ink);
+  box-shadow: var(--shadow-ink);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.panelStripHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 3px solid var(--ink);
+  padding-bottom: 8px;
+  font-family: var(--font-jetbrains-mono), monospace;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+/* Identity Step */
+.identitySpreadGrid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 18px;
+  align-items: stretch;
+}
+
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.fieldLabel {
+  font-family: var(--font-bangers), cursive;
+  font-size: 1.2rem;
+  letter-spacing: 0.06em;
+  color: var(--ink);
+}
+
+.textInput {
+  padding: 13px 15px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  border: 3px solid var(--ink);
+  background: var(--manga-white);
+  color: var(--ink);
+  outline: none;
+  box-shadow: var(--shadow-ink-sm);
+}
+
+.textInput:focus {
+  background: #fffdf5;
+  box-shadow: 4px 4px 0 var(--crimson);
+}
+
+.fieldHint {
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+  font-weight: 500;
+}
+
+.dropZone {
+  border: 3px dashed var(--ink);
+  padding: 20px 16px;
+  background-color: var(--manga-paper);
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.12s ease, background-color 0.12s ease;
+}
+
+.dropZone:hover,
+.dropZoneActive {
+  background-color: var(--manga-tone);
+  transform: translate(-1px, -1px);
+}
+
+.hiddenInput {
+  display: none;
+}
+
+.dropZoneText {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.92rem;
+}
+
+.dropZoneText strong {
+  font-family: var(--font-bangers), cursive;
+  font-size: 1.22rem;
+  letter-spacing: 0.06em;
+}
+
+.dropZoneText span {
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+}
+
+.cropControls {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding: 14px;
+  background: var(--manga-paper);
+  border: 2.5px solid var(--ink);
+}
+
+.cropTitle {
+  font-family: var(--font-jetbrains-mono), monospace;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.sliderRow {
+  display: grid;
+  grid-template-columns: 58px 1fr;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-jetbrains-mono), monospace;
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+
+.sliderRow input[type="range"] {
+  accent-color: var(--ink);
+}
+
+.privacySpeech {
+  font-size: 0.82rem;
+  line-height: 1.45;
+  padding: 11px 14px;
+  background: var(--manga-paper);
+  border: 2.5px solid var(--ink);
+  border-left-width: 7px;
+  color: var(--ink);
+}
+
+.errorBanner {
+  background: var(--ink);
+  color: #ffffff;
+  border: 2.5px solid var(--crimson);
+  padding: 10px 14px;
+  font-weight: 700;
+  font-size: 0.88rem;
+}
+
+.previewInner {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 10px 0;
+}
+
+.posterPreviewMock {
+  width: 100%;
+  max-width: 310px;
+  background: linear-gradient(155deg, #e7d6b6 0%, #cfb68a 100%);
+  border: 4px solid #4e4138;
+  box-shadow: var(--shadow-ink);
+  padding: 16px 14px 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  position: relative;
+  z-index: 2;
+}
+
+.miniWantedHeader {
+  width: 100%;
+  text-align: center;
+  font-family: var(--font-poster-serif), Georgia, serif;
+  font-weight: 900;
+  font-size: 3.15rem;
+  line-height: 0.95;
+  letter-spacing: 0.03em;
+  transform: scaleX(1.06) scaleY(1.26);
+  margin: 4px 0 6px;
+  color: #4a382c;
+}
+
+.portraitFrame {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border: 2.5px solid #3c2e25;
+  background: #cbb283;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.portraitImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  user-select: none;
+  pointer-events: none;
+}
+
+.portraitPlaceholder {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  color: #4f3b2a;
+  padding: 16px;
+}
+
+.portraitPlaceholder span {
+  font-family: var(--font-bangers), cursive;
+  font-size: 1.4rem;
+  letter-spacing: 0.08em;
+}
+
+.portraitPlaceholder small {
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.miniDeadOrAlive {
+  width: 100%;
+  text-align: center;
+  font-family: var(--font-poster-serif), Georgia, serif;
+  font-weight: 900;
+  font-size: 1.08rem;
+  letter-spacing: 0.14em;
+  transform: scaleY(1.2);
+  color: #4a382c;
+}
+
+.miniWantedName {
+  font-family: var(--font-poster-serif), Georgia, serif;
+  font-weight: 900;
+  font-size: 1.2rem;
+  letter-spacing: 0.04em;
+  transform: scaleY(1.2);
+  color: #4a382c;
+  text-align: center;
+  word-break: break-word;
+}
+
+.miniWantedBounty {
+  font-family: var(--font-poster-bounty), sans-serif;
+  font-weight: 700;
+  font-size: 0.98rem;
+  letter-spacing: 0.1em;
+  color: #4a382c;
+}
+
+.draftSfx {
+  position: absolute;
+  bottom: -4px;
+  right: 2px;
+  font-family: var(--font-bangers), cursive;
+  font-size: 3.4rem;
+  color: var(--ink);
+  opacity: 0.12;
+  transform: rotate(-8deg);
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Manga Ink Buttons */
+.inkPrimaryButton {
+  font-family: var(--font-bangers), cursive;
+  font-size: 1.42rem;
+  letter-spacing: 0.08em;
+  background: var(--ink);
+  color: var(--manga-white);
+  border: 3px solid var(--ink);
+  box-shadow: 5px 5px 0 var(--crimson);
+  padding: 12px 24px;
+  transition: transform 0.12s ease, background-color 0.12s ease;
+}
+
+.inkPrimaryButton:hover {
+  background: var(--crimson);
+  transform: translate(-1px, -1px);
+  box-shadow: 6px 6px 0 var(--ink);
+}
+
+.inkPrimaryButton:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+.inkSecondaryButton {
+  font-family: var(--font-bangers), cursive;
+  font-size: 1.18rem;
+  letter-spacing: 0.07em;
+  background: var(--manga-white);
+  color: var(--ink);
+  border: 3px solid var(--ink);
+  box-shadow: var(--shadow-ink-sm);
+  padding: 10px 18px;
+  transition: transform 0.12s ease, background-color 0.12s ease;
+}
+
+.inkSecondaryButton:hover {
+  background: var(--manga-tone);
+  transform: translate(-1px, -1px);
+}
+
+.inkGhostBtn {
+  font-family: var(--font-jetbrains-mono), monospace;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  background: var(--manga-white);
+  color: var(--ink);
+  border: 2.5px solid var(--ink);
+  box-shadow: 3px 3px 0 var(--ink);
+  padding: 9px 14px;
+  transition: transform 0.12s ease, background-color 0.12s ease;
+}
+
+.inkGhostBtn:hover {
+  background: var(--ink);
+  color: var(--manga-white);
+}
+
+.actionRow {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+/* Story Volume Picker */
+.pirateBioPanel {
+  background-color: var(--manga-white);
+  border: 4px solid var(--ink);
+  box-shadow: var(--shadow-ink-sm);
+  padding: 12px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.pirateBioLeft {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.bioPortraitWrap {
+  width: 62px;
+  height: 48px;
+  border: 2.5px solid var(--ink);
+  overflow: hidden;
+  background: var(--ink);
+}
+
+.bioAvatar {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(1) contrast(1.45);
+}
+
+.bioName {
+  font-family: var(--font-bangers), cursive;
+  font-size: 1.55rem;
+  letter-spacing: 0.06em;
+  margin-top: 2px;
+}
+
+.volumeHeaderPanel {
+  background-color: var(--manga-white);
+  border: 4px solid var(--ink);
+  box-shadow: var(--shadow-ink);
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.volumeHeaderBubble {
+  max-width: 340px;
+  background: var(--manga-white);
+  border: 2.5px solid var(--ink);
+  border-radius: 36% / 48%;
+  padding: 11px 18px;
+  text-align: center;
+  font-size: 0.78rem;
+  font-weight: 800;
+  box-shadow: 3px 3px 0 var(--ink);
+}
+
+.storyGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.volumeCard {
+  background: var(--manga-white);
+  border: 4px solid var(--ink);
+  box-shadow: var(--shadow-ink);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: transform 0.14s ease;
+}
+
+.volumeCard:hover {
+  transform: translate(-2px, -2px);
+}
+
+.volumeArtWrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-bottom: 4px solid var(--ink);
+  background: var(--manga-tone);
+  overflow: hidden;
+}
+
+.volumeArtImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: grayscale(1) contrast(1.15);
+}
+
+.volumeNumBadge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: var(--ink);
+  color: var(--manga-white);
+  font-family: var(--font-bangers), cursive;
+  font-size: 1.15rem;
+  letter-spacing: 0.08em;
+  padding: 3px 10px;
+  border: 2px solid var(--manga-white);
+}
+
+.volumeSfxBadge {
+  position: absolute;
+  bottom: 8px;
+  right: 12px;
+  font-family: var(--font-bangers), cursive;
+  font-size: 1.9rem;
+  letter-spacing: 0.06em;
+  color: var(--ink);
+  transform: rotate(-6deg);
+  text-shadow:
+    3px 3px 0 #fff,
+    -2px -2px 0 #fff,
+    2px -2px 0 #fff,
+    -2px 2px 0 #fff;
+}
+
+.volumeBody {
+  padding: 16px 18px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.volumeTopMeta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.volumeSea {
+  font-family: var(--font-jetbrains-mono), monospace;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--ink-muted);
+  text-transform: uppercase;
+}
+
+.volumeTone {
+  font-family: var(--font-jetbrains-mono), monospace;
+  font-size: 0.7rem;
+  font-weight: 700;
+  border: 1.5px solid var(--ink);
+  padding: 2px 8px;
+  background: var(--manga-paper);
+}
+
+.volumeTitle {
+  font-family: var(--font-bangers), cursive;
+  font-size: 1.75rem;
+  letter-spacing: 0.04em;
+  line-height: 1.05;
+}
+
+.volumeSynopsis {
+  font-size: 0.9rem;
+  line-height: 1.48;
+  color: var(--ink-soft);
+  flex: 1;
+}
+
+.volumeFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding-top: 10px;
+  border-top: 2px dashed var(--ink);
+  flex-wrap: wrap;
+}
+
+.volumeBounty {
+  font-family: var(--font-jetbrains-mono), monospace;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.volumeStartBtn {
+  font-family: var(--font-bangers), cursive;
+  font-size: 1.2rem;
+  letter-spacing: 0.08em;
+  background: var(--ink);
+  color: var(--manga-white);
+  border: 2.5px solid var(--ink);
+  box-shadow: 3px 3px 0 var(--crimson);
+  padding: 8px 16px;
+}
+
+.volumeStartBtn:hover {
+  background: var(--crimson);
+}
+
+/* Manga Story HUD */
+.mangaHud {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background: var(--manga-white);
+  border: 4px solid var(--ink);
+  box-shadow: var(--shadow-ink-sm);
+  padding: 12px 16px;
+}
+
+.hudLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.hudTitle {
+  font-family: var(--font-bangers), cursive;
+  font-size: 1.65rem;
+  letter-spacing: 0.05em;
+  line-height: 1.05;
+}
+
+.hudRight {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.bountyTicker {
+  background: var(--ink);
+  color: var(--manga-white);
+  border: 2.5px solid var(--ink);
+  box-shadow: 3px 3px 0 var(--crimson);
+  padding: 6px 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.bountyTicker span {
+  font-family: var(--font-jetbrains-mono), monospace;
+  font-size: 0.62rem;
+  letter-spacing: 0.1em;
+  opacity: 0.8;
+}
+
+.bountyTicker strong {
+  font-family: var(--font-jetbrains-mono), monospace;
+  font-size: 1.05rem;
+}
+
+.narratorControls {
+  display: flex;
+  gap: 6px;
+}
+
+.voiceBtn {
+  font-family: var(--font-jetbrains-mono), monospace;
+  background: var(--manga-white);
+  color: var(--ink);
+  border: 2.5px solid var(--ink);
+  box-shadow: 2px 2px 0 var(--ink);
+  padding: 8px 11px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.voiceBtnActive {
+  background: var(--crimson);
+  color: var(--manga-white);
+}
+
+/* Pure Black-and-White Shonen Manga Page */
+.bwMangaPage {
+  background: var(--manga-white);
+  color: var(--ink);
+  border: 4px solid var(--ink);
+  box-shadow: var(--shadow-ink-lg);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.bwSplashPanel {
+  border: 3.5px solid var(--ink);
+  background-color: var(--manga-white);
+  min-height: 250px;
+  padding: 14px 16px 16px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.bwSplashArt {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(1) contrast(1.22);
+  opacity: 0.42;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.bwSplashVeil {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.25) 0%,
+    rgba(255, 255, 255, 0.65) 100%
+  );
+  pointer-events: none;
+  z-index: 0;
+}
+
+.bwSplashTopRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  position: relative;
+  z-index: 2;
+}
+
+.bwLocationTag {
+  background: var(--ink);
+  color: var(--manga-white);
+  font-family: var(--font-jetbrains-mono), monospace;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 4px 10px;
+  text-transform: uppercase;
+}
+
+.bwKatakanaSfx {
+  font-weight: 900;
+  font-size: 1.65rem;
+  color: var(--ink);
+  letter-spacing: 0.06em;
+  transform: rotate(-6deg);
+  text-shadow:
+    3px 3px 0 #ffffff,
+    -2px -2px 0 #ffffff,
+    2px -2px 0 #ffffff,
+    -2px 2px 0 #ffffff;
+}
+
+.bwGiantSfx {
+  position: absolute;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-54%) rotate(-6deg);
+  font-family: var(--font-bangers), cursive;
+  font-size: clamp(3.6rem, 8.5vw, 6.2rem);
+  letter-spacing: 0.06em;
+  color: var(--ink);
+  opacity: 0.22;
+  pointer-events: none;
+  user-select: none;
+  z-index: 1;
+  line-height: 0.9;
+  text-shadow: 3px 3px 0 #ffffff;
+}
+
+.bwNarratorBox {
+  position: relative;
+  z-index: 2;
+  max-width: 78%;
+  background: var(--manga-white);
+  border: 2.5px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+  padding: 12px 15px;
+  font-size: 0.96rem;
+  line-height: 1.5;
+  font-weight: 600;
+}
+
+.bwMidStrip {
+  display: grid;
+  grid-template-columns: 1.55fr 0.75fr;
+  gap: 12px;
+}
+
+.bwWitnessPanel {
+  border: 3.5px solid var(--ink);
+  background-color: #f4f4f4;
+  min-height: 118px;
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  position: relative;
+  overflow: hidden;
+}
+
+.bwOvalBubble {
+  background: var(--manga-white);
+  border: 2.5px solid var(--ink);
+  border-radius: 50% / 44%;
+  padding: 14px 22px;
+  max-width: 78%;
+  text-align: center;
+  font-weight: 800;
+  font-size: 0.84rem;
+  letter-spacing: 0.03em;
+  line-height: 1.3;
+  box-shadow: 3px 3px 0 var(--ink);
+}
+
+.bwMiniBubble {
+  background: var(--manga-white);
+  border: 2.5px solid var(--ink);
+  border-radius: 50%;
+  padding: 10px 14px;
+  font-family: var(--font-bangers), cursive;
+  font-size: 1.2rem;
+  letter-spacing: 0.08em;
+}
+
+.bwTensionPanel {
+  border: 3.5px solid var(--ink);
+  background-color: var(--ink);
+  color: var(--manga-white);
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+}
+
+.bwTensionLabel {
+  font-family: var(--font-jetbrains-mono), monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  border-bottom: 1.5px solid rgba(255, 255, 255, 0.35);
+  padding-bottom: 4px;
+  width: 100%;
+}
+
+.bwTensionSfx {
+  font-size: 1.8rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  transform: rotate(-4deg);
+}
+
+.bwTensionSub {
+  font-family: var(--font-jetbrains-mono), monospace;
+  font-size: 0.7rem;
+  opacity: 0.82;
+}
+
+.bwHeroPanel {
+  border: 3.5px solid var(--ink);
+  display: grid;
+  grid-template-columns: 0.95fr 1.15fr;
+  min-height: 270px;
+  overflow: hidden;
+  background: var(--manga-white);
+}
+
+.bwDialogueCol {
+  padding: 18px 16px;
+  border-right: 3.5px solid var(--ink);
+  background-color: #f8f8f8;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.bwBgSfx {
+  position: absolute;
+  bottom: -10px;
+  left: 8px;
+  font-family: var(--font-bangers), cursive;
+  font-size: 4.8rem;
+  letter-spacing: 0.04em;
+  color: var(--ink);
+  opacity: 0.12;
+  transform: rotate(-8deg);
+  pointer-events: none;
+  user-select: none;
+}
+
+.bwBubblesStack {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+.bwHeroBubble {
+  background: var(--manga-white);
+  border: 2.5px solid var(--ink);
+  border-radius: 42% / 48%;
+  padding: 16px 20px;
+  text-align: center;
+  font-weight: 800;
+  font-size: 0.88rem;
+  line-height: 1.35;
+  letter-spacing: 0.02em;
+  box-shadow: 3px 3px 0 var(--ink);
+}
+
+.bwHeroBubbleOffset {
+  align-self: flex-end;
+  max-width: 90%;
+}
+
+.bwSpeakerTag {
+  display: block;
+  font-family: var(--font-jetbrains-mono), monospace;
+  font-size: 0.66rem;
+  letter-spacing: 0.1em;
+  color: var(--ink-muted);
+  margin-bottom: 4px;
+  text-transform: uppercase;
+}
+
+.bwPortraitCol {
+  position: relative;
+  overflow: hidden;
+  background: #111111;
+  min-height: 260px;
+}
+
+.bwPortraitImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: grayscale(1) contrast(1.58) brightness(1.04);
+}
+
+.bwPortraitHalftone {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(0, 0, 0, 0.24) 1px, transparent 1px);
+  background-size: 5px 5px;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
+
+.bwPortraitSpeedlines {
+  position: absolute;
+  inset: 0;
+  background-image: repeating-conic-gradient(
+    from 0deg at 50% 50%,
+    rgba(255, 255, 255, 0.08) 0deg 1.5deg,
+    transparent 1.5deg 8deg
+  );
+  box-shadow: inset 0 0 38px rgba(0, 0, 0, 0.45);
+  pointer-events: none;
+}
+
+.bwChoicesWrap {
+  border: 3.5px solid var(--ink);
+  padding: 14px;
+  background: var(--manga-white);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.bwChoicesHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  border-bottom: 2.5px solid var(--ink);
+  padding-bottom: 8px;
+  font-family: var(--font-bangers), cursive;
+  font-size: 1.35rem;
+  letter-spacing: 0.06em;
+}
+
+.bwChoicesHint {
+  font-family: var(--font-jetbrains-mono), monospace;
+  font-size: 0.72rem;
+  background: var(--ink);
+  color: var(--manga-white);
+  padding: 3px 8px;
+}
+
+.bwChoicesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.bwChoiceCard {
+  text-align: left;
+  background: var(--manga-white);
+  color: var(--ink);
+  border: 2.5px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: transform 0.12s ease, background-color 0.12s ease, color 0.12s ease;
+}
+
+.bwChoiceCard:hover {
+  background: var(--ink);
+  color: var(--manga-white);
+  transform: translate(-2px, -2px);
+}
+
+.bwChoiceMeta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.bwChoiceIndex {
+  font-family: var(--font-bangers), cursive;
+  font-size: 1.25rem;
+  letter-spacing: 0.06em;
+}
+
+.bwChoiceTag {
+  font-family: var(--font-jetbrains-mono), monospace;
+  font-size: 0.68rem;
+  font-weight: 700;
+  border: 1.5px solid currentColor;
+  padding: 2px 7px;
+}
+
+.bwChoiceLabel {
+  font-weight: 700;
+  font-size: 0.92rem;
+  line-height: 1.38;
+}
+
+.bwOutcomePanel {
+  border: 3.5px solid var(--ink);
+  background-color: var(--manga-white);
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.bwOutcomeTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.bwOutcomeStamp {
+  font-family: var(--font-bangers), cursive;
+  font-size: 1.35rem;
+  letter-spacing: 0.08em;
+  color: var(--ink);
+}
+
+.bwBountyBump {
+  font-family: var(--font-jetbrains-mono), monospace;
+  font-weight: 700;
+  font-size: 0.95rem;
+  background: var(--crimson);
+  color: var(--manga-white);
+  padding: 5px 12px;
+  border: 2px solid var(--ink);
+}
+
+.bwOutcomeText {
+  font-size: 0.98rem;
+  line-height: 1.55;
+  font-weight: 600;
+  background: var(--manga-white);
+  border-left: 4px solid var(--ink);
+  padding: 8px 12px;
+}
+
+/* Poster Studio Spread */
+.posterSpreadGrid {
+  display: grid;
+  grid-template-columns: 1fr 0.85fr;
+  gap: 18px;
+  align-items: start;
+}
+
+.posterCanvasWrap {
+  display: flex;
+  justify-content: center;
+  padding: 8px 0;
+}
+
+.posterCanvas {
+  width: 100%;
+  max-width: 440px;
+  height: auto;
+  border: 3px solid var(--ink);
+  box-shadow: 8px 8px 0 var(--ink);
+  background: var(--parchment);
+}
+
+.bountySummaryBox {
+  background: var(--ink);
+  color: var(--manga-white);
+  padding: 16px;
+  border: 2.5px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--crimson);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.summaryRank {
+  font-family: var(--font-jetbrains-mono), monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  color: #f3c86b;
+}
+
+.summaryAmount {
+  font-family: var(--font-poster-serif), Georgia, serif;
+  font-size: 1.75rem;
+  font-weight: 900;
+}
+
+.summaryEpithet {
+  font-size: 0.85rem;
+  opacity: 0.86;
+}
+
+.filterGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.filterButtons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.filterButtonsTwo {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.filterBtn {
+  padding: 9px 10px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  border: 2.5px solid var(--ink);
+  background: var(--manga-white);
+  color: var(--ink);
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+.filterBtnActive {
+  background: var(--ink);
+  color: var(--manga-white);
+  box-shadow: 2px 2px 0 var(--crimson);
+}
+
+.toggleRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.posterActions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+@media (max-width: 860px) {
+  .identitySpreadGrid,
+  .storyGrid,
+  .bwMidStrip,
+  .bwHeroPanel,
+  .bwChoicesGrid,
+  .posterSpreadGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .bwDialogueCol {
+    border-right: none;
+    border-bottom: 3.5px solid var(--ink);
+  }
+
+  .bwNarratorBox {
+    max-width: 100%;
+  }
+
+  .topBar {
+    flex-direction: column;
+    gap: 10px;
+    padding: 12px 14px;
+  }
+
+  .stepper {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
