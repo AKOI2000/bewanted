@@ -132,8 +132,15 @@ export default function BeWantedApp() {
       </main>
 
       <footer className={styles.mangaFooter}>
-        <span>WEEKLY GRAND LINE ISSUE • 100% CLIENT-SIDE</span>
-        <span>NOTHING IS STORED • REFRESH TO CLEAR</span>
+        <div className={styles.mangaFooterTop}>
+          <span>WEEKLY GRAND LINE ISSUE • 100% CLIENT-SIDE</span>
+          <span>NOTHING IS STORED • REFRESH TO CLEAR</span>
+        </div>
+        <p className={styles.mangaFooterDisclaimer}>
+          Fan-made <strong>One Piece</strong> tribute — built by a fan just for
+          fun. Not affiliated with or endorsed by Eiichiro Oda, Shueisha, or Toei
+          Animation.
+        </p>
       </footer>
     </div>
   );
