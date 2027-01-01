@@ -15,7 +15,7 @@ export const STORIES = [
       {
         chapterNumber: 1,
         title: "Harbor Under Siege",
-        location: "Dawn Port Pier — 06:00",
+        location: "Dawn Port Pier, 06:00",
         sfx: "BOOM!!",
         katakanaSfx: "ドォン!!",
         witnessLine: "HEY!! WHO JUST WALKED PAST THE CANNON LINE?!",
@@ -63,7 +63,7 @@ export const STORIES = [
         witnessLine: "CAPTAIN VANE?! HE JUST REFUSED THE BRIBE!!",
         sceneMood: "marine",
         narration:
-          "Captain Vane—infamous for his twin steel gauntlets—steps onto the courtyard balcony. Spotting {name}, he sneers and tosses a pouch of gold onto the cobblestones.",
+          "Captain Vane, infamous for his twin steel gauntlets, steps onto the courtyard balcony. Spotting {name}, he sneers and tosses a pouch of gold onto the cobblestones.",
         dialogue:
           "\"Keep your bribe, Captain. I didn't sail this far to work for the Navy.\"",
         choices: [
@@ -144,7 +144,7 @@ export const STORIES = [
       {
         chapterNumber: 4,
         title: "The News Coo Broadcast",
-        location: "Open Sea — Sunset",
+        location: "Open Sea, Sunset",
         sfx: "DON!!",
         katakanaSfx: "ドン!!",
         witnessLine: "MARINE HQ IS FURIOUS!! PRINT THE POSTER NOW!!",
@@ -170,7 +170,7 @@ export const STORIES = [
             trait: "chaos",
             bountyDelta: 22000000,
             outcome:
-              "Every passing ship sees {name}'s mark glowing in the lighthouse beam—an unforgettable insult to the Navy.",
+              "Every passing ship sees {name}'s mark glowing in the lighthouse beam, an unforgettable insult to the Navy.",
           },
           {
             id: "dp-4c",
@@ -207,7 +207,7 @@ export const STORIES = [
         witnessLine: "A SHIP JUST FELL OUT OF THE CLOUDS?!",
         sceneMood: "sky",
         narration:
-          "A towering geyser of ocean water launches your vessel above the storm clouds. Sunlight blinds the deck as golden ruins shimmer in the distance—and {name} spots a rival pirate armada already anchored.",
+          "A towering geyser of ocean water launches your vessel above the storm clouds. Sunlight blinds the deck as golden ruins shimmer in the distance, and {name} spots a rival pirate armada already anchored.",
         dialogue:
           "\"Gold in the clouds and rivals at the gate? Now THAT is an adventure!\"",
         choices: [
@@ -330,7 +330,7 @@ export const STORIES = [
       {
         chapterNumber: 4,
         title: "Splashdown in the Grand Line",
-        location: "Blue Sea — Cloudfall",
+        location: "Blue Sea, Cloudfall",
         sfx: "SPLASH!!",
         katakanaSfx: "バシャァ!!",
         witnessLine: "THEY MADE IT BACK TO THE BLUE SEA ALIVE!!",
@@ -338,7 +338,7 @@ export const STORIES = [
         narration:
           "Your ship plunges safely back into the Grand Line in a burst of sea spray. Waiting intelligence birds already carry a fresh Marine dossier stamped URGENT with {name}'s face.",
         dialogue:
-          "\"They can't even guard the clouds—let's see how they handle the Grand Line!\"",
+          "\"They can't even guard the clouds. Let's see how they handle the Grand Line!\"",
         choices: [
           {
             id: "gb-4a",
@@ -347,7 +347,7 @@ export const STORIES = [
             trait: "chaos",
             bountyDelta: 25000000,
             outcome:
-              "The coin dents the scout ship's mast—a brazen calling card that pushes {name}'s bounty sky-high.",
+              "The coin dents the scout ship's mast, a brazen calling card that pushes {name}'s bounty sky-high.",
           },
           {
             id: "gb-4b",
@@ -393,7 +393,7 @@ export const STORIES = [
         witnessLine: "IMPOSSIBLE!! NOBODY BREAKS OUT OF LEVEL 4!!",
         sceneMood: "prison",
         narration:
-          "Sea-prism bars hum with cold blue light. Saltwater drips from the iron ceiling as guards march past. Across the corridor, infamous outlaws whisper that nobody has ever escaped—until {name} smiles.",
+          "Sea-prism bars hum with cold blue light. Saltwater drips from the iron ceiling as guards march past. Across the corridor, infamous outlaws whisper that nobody has ever escaped, until {name} smiles.",
         dialogue:
           "\"No one's escaped yet? Good. I hate following someone else's footsteps.\"",
         choices: [
@@ -437,7 +437,7 @@ export const STORIES = [
         narration:
           "Warden Krag blocks the narrow bridge above the whirlpool shaft, flanked by armored Sea-Beast hounds. He slams his halberd into the iron floor and points straight at {name}.",
         dialogue:
-          "\"Step aside, Warden—your fortress is about to lose its spotless record!\"",
+          "\"Step aside, Warden. Your fortress is about to lose its spotless record!\"",
         choices: [
           {
             id: "ir-2a",
@@ -455,7 +455,7 @@ export const STORIES = [
             trait: "chaos",
             bountyDelta: 52000000,
             outcome:
-              "Chaos erupts as the bridge drops cleanly into the dockyard—landing {name} right beside the escape ships.",
+              "Chaos erupts as the bridge drops cleanly into the dockyard, landing {name} right beside the escape ships.",
           },
           {
             id: "ir-2c",
@@ -489,7 +489,7 @@ export const STORIES = [
             bountyDelta: 75000000,
             bountyMultiplier: 1.25,
             outcome:
-              "A direct hit! The Gates of Justice jam wide open—Marine HQ declares {name} a historic embarrassment to the World Government.",
+              "A direct hit! The Gates of Justice jam wide open, and Marine HQ declares {name} a historic embarrassment to the World Government.",
           },
           {
             id: "ir-3b",
@@ -522,7 +522,7 @@ export const STORIES = [
         witnessLine: "MARINE HQ IS FURIOUS!! PRINT THE POSTER NOW!!",
         sceneMood: "escape",
         narration:
-          "Iron Reef shrinks into the storm behind you. Emergency dispatches flash across Marine Headquarters: the first breakout in fifty years—masterminded by {name}.",
+          "Iron Reef shrinks into the storm behind you. Emergency dispatches flash across Marine Headquarters: the first breakout in fifty years, masterminded by {name}.",
         dialogue:
           "\"Keep the cell warm for someone else. The Grand Line belongs to the free!\"",
         choices: [
@@ -533,7 +533,7 @@ export const STORIES = [
             trait: "infamy",
             bountyDelta: 45000000,
             outcome:
-              "Fleet Command slams the desk in fury—{name}'s bounty skyrockets overnight!",
+              "Fleet Command slams the desk in fury, and {name}'s bounty skyrockets overnight!",
           },
           {
             id: "ir-4b",
@@ -551,7 +551,7 @@ export const STORIES = [
             trait: "cunning",
             bountyDelta: 30000000,
             outcome:
-              "The Navy can't even track where {name} went—making the bounty even more urgent.",
+              "The Navy can't even track where {name} went, making the bounty even more urgent.",
           },
         ],
       },
@@ -568,12 +568,12 @@ export const STORIES = [
     coverImage: "/manga/devil-fruit.jpg",
     accent: "#9b5de5",
     synopsis:
-      "Inside a neon-lit New World auction house, a legendary Mythical Devil Fruit goes up for bid—guarded by an Emperor's brokers and a Marine Admiral in disguise.",
+      "Inside a neon-lit New World auction house, a legendary Mythical Devil Fruit goes up for bid, guarded by an Emperor's brokers and a Marine Admiral in disguise.",
     chapters: [
       {
         chapterNumber: 1,
         title: "The Velvet Auction Hall",
-        location: "Gilded Archipelago — Ballroom",
+        location: "Gilded Archipelago, Ballroom",
         sfx: "GASP!!",
         katakanaSfx: "ザワッ!!",
         witnessLine: "WAIT A SECOND... IS THAT A MARINE ADMIRAL IN ROW ONE?!",
@@ -599,7 +599,7 @@ export const STORIES = [
             trait: "cunning",
             bountyDelta: 60000000,
             outcome:
-              "Lights flicker back on to reveal a grinning face carved on a melon—while {name} pockets the real prize!",
+              "Lights flicker back on to reveal a grinning face carved on a melon while {name} pockets the real prize!",
           },
           {
             id: "df-1c",
@@ -621,7 +621,7 @@ export const STORIES = [
         witnessLine: "THE CHANDELIERS ARE SHATTERING!! GET DOWN!!",
         sceneMood: "clash",
         narration:
-          "The Admiral throws off his disguise—pressure ripples through the hall as chandeliers shatter! Underworld brokers dive for cover while the Admiral steps directly into {name}'s path.",
+          "The Admiral throws off his disguise. Pressure ripples through the hall as chandeliers shatter! Underworld brokers dive for cover while the Admiral steps directly into {name}'s path.",
         dialogue:
           "\"You came all the way to the New World to stop me? Show me what an Admiral's got!\"",
         choices: [
@@ -641,7 +641,7 @@ export const STORIES = [
             trait: "chaos",
             bountyDelta: 130000000,
             outcome:
-              "Awakened energy erupts across the ballroom! Nobody—not even the Admiral—expected {name} to eat a billion-berry prize on the spot!",
+              "Awakened energy erupts across the ballroom! Nobody, not even the Admiral, expected {name} to eat a billion-berry prize on the spot!",
           },
           {
             id: "df-2c",
@@ -695,7 +695,7 @@ export const STORIES = [
             bountyDelta: 90000000,
             bountyMultiplier: 1.15,
             outcome:
-              "The islanders cheer {name} as a hero—which scares the World Government even more than a villain.",
+              "The islanders cheer {name} as a hero, which scares the World Government even more than a villain.",
           },
         ],
       },
@@ -719,7 +719,7 @@ export const STORIES = [
             trait: "infamy",
             bountyDelta: 80000000,
             outcome:
-              "The sea itself trembles—{name} is officially one of the most dangerous pirates alive!",
+              "The sea itself trembles. {name} is officially one of the most dangerous pirates alive!",
           },
           {
             id: "df-4b",
@@ -737,7 +737,7 @@ export const STORIES = [
             trait: "cunning",
             bountyDelta: 70000000,
             outcome:
-              "Mystery multiplies fear—Marine HQ marks {name} with top-tier priority.",
+              "Mystery multiplies fear. Marine HQ marks {name} with top-tier priority.",
           },
         ],
       },

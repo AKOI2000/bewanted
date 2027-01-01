@@ -136,8 +136,51 @@ export default function BeWantedApp() {
           <span>WEEKLY GRAND LINE ISSUE • 100% CLIENT-SIDE</span>
           <span>NOTHING IS STORED • REFRESH TO CLEAR</span>
         </div>
+        <div className={styles.mangaFooterCreator}>
+          <span>
+            Built by <strong>Olayinka Ismail Alausa</strong> (Full-Stack Developer,
+            Lagos)
+          </span>
+          <nav className={styles.creatorLinks} aria-label="Creator links">
+            <a
+              href="https://github.com/AKOI2000"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub
+            </a>
+            <a
+              href="https://x.com/codeAlausa"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              X
+            </a>
+            <a
+              href="https://www.linkedin.com/in/codeAlausa"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn
+            </a>
+            <a
+              href="https://www.instagram.com/olayinkaalausa"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Instagram
+            </a>
+            <a
+              href="https://make-a-site.alausayinka.workers.dev"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Make-A-Site
+            </a>
+          </nav>
+        </div>
         <p className={styles.mangaFooterDisclaimer}>
-          Fan-made <strong>One Piece</strong> tribute — built by a fan just for
+          Fan-made <strong>One Piece</strong> tribute, built by a fan just for
           fun. Not affiliated with or endorsed by Eiichiro Oda, Shueisha, or Toei
           Animation.
         </p>

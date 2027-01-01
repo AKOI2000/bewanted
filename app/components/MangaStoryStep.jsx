@@ -210,7 +210,7 @@ export default function MangaStoryStep({
         {!currentOutcome ? (
           <div className={styles.bwChoicesWrap}>
             <div className={styles.bwChoicesHeader}>
-              <span>NEXT MOVE — {pirateName.toUpperCase()}</span>
+              <span>NEXT MOVE || {pirateName.toUpperCase()}</span>
               <span className={styles.bwChoicesHint}>
                 YOUR CHOICE SETS YOUR BOUNTY
               </span>
@@ -251,7 +251,7 @@ export default function MangaStoryStep({
               >
                 {isLastChapter
                   ? "REVEAL MY WANTED POSTER →"
-                  : `TURN PAGE — CH. 0${chapterIndex + 2} →`}
+                  : `TURN PAGE || CH. 0${chapterIndex + 2} →`}
               </button>
             </div>
           </div>

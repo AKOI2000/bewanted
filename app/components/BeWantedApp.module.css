@@ -120,6 +120,43 @@
   gap: 8px;
 }
 
+.mangaFooterCreator {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  border-top: 1.5px dashed rgba(11, 11, 11, 0.25);
+  padding-top: 8px;
+  font-family: var(--font-space-grotesk), system-ui, sans-serif;
+  font-size: 0.82rem;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+.creatorLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.creatorLinks a {
+  font-family: var(--font-jetbrains-mono), monospace;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--ink);
+  border: 1.5px solid var(--ink);
+  padding: 2px 8px;
+  background: var(--manga-paper);
+  text-decoration: none;
+  transition: background-color 0.12s ease, color 0.12s ease;
+}
+
+.creatorLinks a:hover {
+  background: var(--ink);
+  color: var(--manga-white);
+}
+
 .mangaFooterDisclaimer {
   font-family: var(--font-space-grotesk), system-ui, sans-serif;
   font-size: 0.78rem;

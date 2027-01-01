@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Espresso outer poster border -->
+  <rect x="4" y="2" width="56" height="60" rx="5" fill="#3d2517" />
+  <!-- Aged parchment sheet -->
+  <rect x="8" y="6" width="48" height="52" rx="2" fill="#e5cfa4" />
+  <!-- Top crimson manga stripe -->
+  <rect x="12" y="10" width="40" height="7" fill="#c81d25" />
+  <!-- Stylized One Piece Berry symbol (B with vertical slash) -->
+  <g stroke="#3d2517" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M25 23 L25 49" stroke-width="4.5" />
+    <path d="M23 23 C41 22 42 35 25 36" stroke-width="4.5" />
+    <path d="M25 36 C44 36 44 50 23 49" stroke-width="4.5" />
+    <path d="M32 19 L32 53" stroke-width="3.2" />
+    <path d="M37 20 C31 18 28 24 32 30 C36 36 35 43 31 48 C28 52 33 55 37 52" stroke-width="2.8" />
+  </g>
+</svg>

@@ -200,7 +200,7 @@ export default function PosterStep({
           </label>
 
           <div className={styles.privacySpeech}>
-            <strong>NO SERVER STORAGE:</strong> Download your poster now—your
+            <strong>NO SERVER STORAGE:</strong> Download your poster now. Your
             photo and bounty vanish as soon as you refresh or close this tab.
           </div>
 
